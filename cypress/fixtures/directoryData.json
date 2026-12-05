@@ -1,0 +1,11 @@
+{
+  "searchFilters": {
+    "jobTitle": "Chief Financial Officer",
+    "location": "New York Sales Office",
+    "employeeNameSubstr": "Peter",
+    "invalidEmployeeName": "ZZZNonExistentPersonXYZ"
+  },
+  "expectedFeedback": {
+    "noRecords": "No Records Found"
+  }
+}

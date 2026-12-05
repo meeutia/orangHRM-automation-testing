@@ -1,0 +1,18 @@
+{
+  "validCredentials": {
+    "username": "Admin",
+    "password": "admin123"
+  },
+  "invalidPassword": {
+    "username": "Admin",
+    "password": "wrongPassword123"
+  },
+  "invalidUsername": {
+    "username": "NonExistentUser",
+    "password": "admin123"
+  },
+  "expectedMessages": {
+    "invalidCredentials": "Invalid credentials",
+    "fieldRequired": "Required"
+  }
+}

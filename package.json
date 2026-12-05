@@ -1,0 +1,16 @@
+{
+  "name": "orangehrm-automation",
+  "version": "1.0.0",
+  "description": "Automation Testing OrangeHRM POM",
+  "main": "index.js",
+  "scripts": {
+    "cy:open": "cypress open",
+    "cy:run": "cypress run --headless --browser chrome",
+    "test:login": "cypress run --spec 'cypress/e2e/login.cy.js'",
+    "test:directory": "cypress run --spec 'cypress/e2e/directory.cy.js'",
+    "test:recruitment": "cypress run --spec 'cypress/e2e/recruitment.cy.js'"
+  },
+  "devDependencies": {
+    "cypress": "^13.0.0"
+  }
+}

@@ -1,0 +1,18 @@
+{
+  "newCandidate": {
+    "firstName": "Budi",
+    "middleName": "Sanber",
+    "lastName": "Pratama",
+    "email": "budi.pratama.qa@example.com",
+    "contactNumber": "081298765432"
+  },
+  "invalidEmailCandidate": {
+    "firstName": "John",
+    "lastName": "Doe",
+    "email": "johndoe-invalid-format"
+  },
+  "expectedValidation": {
+    "required": "Required",
+    "emailFormat": "Expected format: admin@example.com"
+  }
+}   
